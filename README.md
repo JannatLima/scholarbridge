@@ -1,4 +1,4 @@
-🎓 ScholarBridge
+**🎓 ScholarBridge**
 AI-Powered Academic Outreach & Opportunity Management
 
 🌐Website: https://scholarbridge.jaarif.com/
