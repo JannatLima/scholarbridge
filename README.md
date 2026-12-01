@@ -1,16 +1,31 @@
-# React + Vite
+🎓 ScholarBridge
+AI-Powered Academic Outreach & Opportunity Management
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🌐Website: https://scholarbridge.jaarif.com/
 
-Currently, two official plugins are available:
+ScholarBridge is an AI-powered platform designed to help students discover professors, explore universities, find scholarship opportunities, and manage academic outreach in one place.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+✨ Key Features
+- AI Professor Discovery: Find potential research supervisors and academic contacts.
+- Professors CRM: Organize professor leads and track outreach progress.
+- AI Email Generation: Create personalized emails for contacting professors.
+- University & Scholarship Discovery: Explore academic institutions and funding opportunities.
+- Outreach Dashboard: Monitor emails, replies, follow-ups, and engagement.
+- Document Vault & AI Co-Pilot: Support academic document management and AI-assisted tasks.
 
-## React Compiler
+ 🛠️ Technology Stack
+- Frontend: React 19, Vite 8, Tailwind CSS 3
+- Backend & Cloud: Firebase, Firebase Admin SDK
+- AI Integration: Google Generative AI SDK
+- Analytics: Vercel Analytics
+- Tools: ESLint, PostCSS, Autoprefixer, Lucide React
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🚀 Project Status
+Currently under development, with the web platform available and the Android application undergoing Google Play review preparations.
 
-## Expanding the ESLint configuration
+👥 Team
+- Jarif Huda Angon — Founder
+- Jannatul Ferdous Lima — Co-founder
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+*Building connections. Creating opportunities. Bridging futures.*
